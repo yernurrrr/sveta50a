@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шақыру - 50 жас</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* Настройки фона */
+            background-image: url('Gemini_Generated_Image_75k96a75k96a75k9.png'); /* Имя вашего файла с фоном */
+            background-size: cover; /* Растягивает фон на весь экран */
+            background-position: center;
+            background-attachment: fixed; /* Фон стоит на месте при прокрутке */
+            background-repeat: no-repeat;
+
+            /* Выравнивание приглашения по центру */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Высота на весь экран */
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px; /* Максимальная ширина приглашения (как на телефоне) */
+            padding: 20px;
+            box-sizing: border-box;
+
+            /* Анимация появления (красиво всплывает) */
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .invite-img {
+            width: 100%;
+            height: auto;
+            display: block;
+
+            /* Тень, чтобы карточка "парила" над фоном */
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            border-radius: 15px; /* Скругленные углы */
+        }
+
+        /* Анимация */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="50a.png" alt="Приглашение на юбилей" class="invite-img">
+    </div>
+
+</body>
+</html>
